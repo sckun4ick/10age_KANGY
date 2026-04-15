@@ -1,0 +1,1020 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "Popins-R";
+  src: url(resource/font/Popins/Poppins-Regular.ttf);
+}
+@font-face {
+  font-family: "Popins-SB";
+  src: url(resource/font/Popins/Poppins-SemiBold.ttf);
+}
+@font-face {
+  font-family: "Raleway-B";
+  src: url(resource/font/Raleway/Raleway-v4020-Bold.otf);
+}
+header {
+  width: 100%;
+  height: 20vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+nav {
+  width: 80%;
+  height: 80%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+ul {
+  width: 50%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  font-family: "Popins-R";
+  font-size: 14px;
+  color: #311F09;
+  transition: 0.5s all ease;
+}
+
+a:hover {
+  color: #FF8A00;
+}
+
+.cheto {
+  width: 20%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cheto div {
+  min-width: 50px;
+  min-height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 100%;
+  background-color: #D0CCC7;
+}
+
+.cheto div img {
+  width: auto;
+  height: 75%;
+}
+
+.a_green_butt{
+    width: 60%;
+    height: 100%;
+}
+
+.greenButt{
+    width: 100%;
+    height: 100%;
+  border-style: none;
+  border-radius: 100px;
+  padding: 5%;
+  background-color: #3FA72F;
+  color: white;
+  font-family: "Popins-R";
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+
+.greenButt:hover {
+  background-color: #81e671;
+}
+
+.book {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.book .center_book {
+  width: 80%;
+  height: 80%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.book .center_book img {
+  width: 50%;
+  height: auto;
+  position: relative;
+  right: 12.5%;
+  transition: 0.5s all ease;
+}
+.book .center_book img:hover {
+  width: 52%;
+}
+.book .center_book div {
+  width: 50%;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.book .center_book div h1 {
+  font-family: "Raleway-B";
+  font-size: 72px;
+  color: #311F09;
+}
+.book .center_book div input {
+  width: 100%;
+  height: 20%;
+  border-style: none;
+  border-radius: 15px;
+  padding: 5%;
+  background-color: #F5F5F5;
+  font-family: "Popins-R";
+  font-size: 14px;
+  color: #A08D76;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+.book .center_book div input:focus {
+  outline: none;
+  background-color: #E8E8E8;
+}
+.book .center_book div button {
+  width: 100%;
+  height: 20%;
+  border-style: none;
+  border-radius: 20px;
+  padding: 5%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #FF8A00;
+  color: white;
+  font-family: "Popins-R";
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+.book .center_book div button:hover {
+  background-color: #ffaf54;
+}
+
+.hiden_section {
+  width: 100%;
+  height: 200vh;
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  background-color: rgba(49, 31, 9, 0.8392156863);
+  z-index: 2;
+}
+.hiden_section .close {
+  width: 64px;
+  height: 64px;
+  border-style: none;
+  border-radius: 100px;
+  background-color: #FfFfFf;
+  transition: 0.5s all ease;
+  margin-bottom: 50px;
+}
+.hiden_section .close img {
+  width: 35%;
+  height: auto;
+}
+.hiden_section .close:hover {
+  transform: scale(1.1);
+  background-color: #d4d4d4;
+}
+.hiden_section .reservation {
+  width: 80%;
+  height: 80%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #FfFfFf;
+}
+.hiden_section .reservation .center_reservation1 {
+  width: 80%;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.hiden_section .reservation .center_reservation1 .header_reser {
+  width: 100%;
+  height: 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.hiden_section .reservation .center_reservation1 .header_reser img {
+  width: auto;
+  height: 50px;
+}
+.hiden_section .reservation .center_reservation1 .header_reser div {
+  width: 20%;
+  height: 70%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.hiden_section .reservation .center_reservation1 .header_reser div button {
+  width: 45%;
+  height: 70%;
+  border-style: none;
+  border-radius: 100px;
+  color: white;
+  font-family: "Popins-SB";
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+.hiden_section .reservation .center_reservation1 .header_reser div button:first-child {
+  background-color: #FF8A00;
+}
+.hiden_section .reservation .center_reservation1 .header_reser div button:first-child:hover {
+  background-color: #ffaf54;
+}
+.hiden_section .reservation .center_reservation1 .header_reser div button:last-child {
+  background-color: #3FA72F;
+}
+.hiden_section .reservation .center_reservation1 .header_reser div button:last-child:hover {
+  background-color: #81e671;
+}
+.hiden_section .reservation .center_reservation1 h1 {
+  font-family: "Raleway-B";
+  font-size: 72px;
+  color: #311F09;
+  margin-bottom: 3%;
+}
+.hiden_section .reservation .center_reservation1 .gay {
+  width: 100%;
+  height: 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(138, 234, 255, 0.2980392157);
+  border-radius: 15px;
+  margin-bottom: 5%;
+}
+.hiden_section .reservation .center_reservation1 .gay p {
+  font-family: "Popins-R";
+  font-size: 14px;
+  color: #311F09;
+  text-align: center;
+}
+.hiden_section .reservation .center_reservation1 .gay p b {
+  font-family: "Popins-SB";
+}
+.hiden_section .reservation .center_reservation1 h2 {
+  width: 100%;
+  font-family: "Popins-SB";
+  font-size: 25px;
+  color: #311F09;
+  margin-bottom: 3%;
+}
+.hiden_section .reservation .center_reservation1 .form_columns {
+  width: 100%;
+  height: 65%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.hiden_section .reservation .center_reservation1 .form_columns .vvodnie {
+  width: 55%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.hiden_section .reservation .center_reservation1 .form_columns .vvodnie input {
+  width: 100%;
+  height: 8%;
+  border-style: none;
+  border-radius: 15px;
+  background-color: #F5F5F5;
+  font-family: "Popins-R";
+  font-size: 14px;
+  color: #A08D76;
+  transition: 0.5s all ease;
+  padding: 5%;
+}
+.hiden_section .reservation .center_reservation1 .form_columns .vvodnie input:focus {
+  outline: none;
+  background-color: #E8E8E8;
+}
+.hiden_section .reservation .center_reservation1 .form_columns .vvodnie .select_center_reservestion {
+  width: 100%;
+  height: 12%;
+  border-style: none;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  background-color: #F5F5F5;
+  font-family: "Popins-R";
+  font-size: 14px;
+  color: #A08D76;
+  padding: 5%;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+.hiden_section .reservation .center_reservation1 .form_columns .vvodnie textarea {
+  width: 100%;
+  height: 20%;
+  border-style: none;
+  border-radius: 15px;
+  background-color: #F5F5F5;
+  font-family: "Popins-R";
+  font-size: 14px;
+  color: #A08D76;
+  padding: 5%;
+  resize: none;
+  transition: 0.5s all ease;
+}
+.hiden_section .reservation .center_reservation1 .form_columns .vvodnie textarea:focus {
+  outline: none;
+  background-color: #E8E8E8;
+}
+.hiden_section .reservation .center_reservation1 .form_columns .vvodnie .checkbox_group {
+  width: 100%;
+  height: 8%;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+}
+.hiden_section .reservation .center_reservation1 .form_columns .vvodnie .checkbox_group input {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+}
+.hiden_section .reservation .center_reservation1 .form_columns .vvodnie .checkbox_group p {
+  font-family: "Popins-R";
+  font-size: 12px;
+  color: #5C4529;
+}
+.hiden_section .reservation .center_reservation1 .form_columns .vvodnie .confirm_btn {
+  width: 100%;
+  height: 12%;
+  border-style: none;
+  border-radius: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #FF8A00;
+  color: white;
+  font-family: "Popins-R";
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+.hiden_section .reservation .center_reservation1 .form_columns .vvodnie .confirm_btn:hover {
+  background-color: #ffaf54;
+}
+.hiden_section .reservation .center_reservation1 .form_columns .info {
+  width: 42%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.hiden_section .reservation .center_reservation1 .form_columns .info .detail_card {
+  width: 100%;
+  height: 35%;
+  background-color: #F5F5F5;
+  border-radius: 15px;
+  padding: 5%;
+}
+.hiden_section .reservation .center_reservation1 .form_columns .info .detail_card h3 {
+  font-family: "Popins-SB";
+  font-size: 20px;
+  color: #311F09;
+  margin-bottom: 5%;
+}
+.hiden_section .reservation .center_reservation1 .form_columns .info .detail_card .detail_item {
+  width: 90%;
+  height: 20%;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  margin-bottom: 5%;
+}
+.hiden_section .reservation .center_reservation1 .form_columns .info .detail_card .detail_item img {
+  width: auto;
+  height: 50%;
+  margin-right: 15px;
+}
+.hiden_section .reservation .center_reservation1 .form_columns .info .detail_card .detail_item p {
+  font-family: "Popins-R";
+  font-size: 14px;
+  color: #5C4529;
+}
+.hiden_section .reservation .center_reservation1 .form_columns .info .text_info_card {
+  width: 100%;
+  height: 60%;
+}
+.hiden_section .reservation .center_reservation1 .form_columns .info .text_info_card h3 {
+  font-family: "Popins-SB";
+  font-size: 20px;
+  color: #311F09;
+  margin-bottom: 5%;
+}
+.hiden_section .reservation .center_reservation1 .form_columns .info .text_info_card p {
+  font-family: "Popins-R";
+  font-size: 14px;
+  color: #5C4529;
+  line-height: 180%;
+  margin-bottom: 3%;
+}
+.hiden_section .reservation .center_reservation2 {
+  width: 80%;
+  height: 80%;
+  display: none;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  position: absolute;
+  background-color: #F9F9F9;
+  z-index: 10;
+}
+.hiden_section .reservation .center_reservation2 .header_reser {
+  width: 80%;
+  height: 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.hiden_section .reservation .center_reservation2 .header_reser img {
+  width: auto;
+  height: 50px;
+}
+.hiden_section .reservation .center_reservation2 .header_reser div {
+  width: 20%;
+  height: 50%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.hiden_section .reservation .center_reservation2 .header_reser div button {
+  width: 45%;
+  height: 70%;
+  border-style: none;
+  border-radius: 100px;
+  color: white;
+  font-family: "Popins-SB";
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+.hiden_section .reservation .center_reservation2 .header_reser div button:first-child {
+  background-color: #FF8A00;
+}
+.hiden_section .reservation .center_reservation2 .header_reser div button:first-child:hover {
+  background-color: #ffaf54;
+}
+.hiden_section .reservation .center_reservation2 .header_reser div button:last-child {
+  background-color: #3FA72F;
+}
+.hiden_section .reservation .center_reservation2 .header_reser div button:last-child:hover {
+  background-color: #81e671;
+}
+.hiden_section .reservation .center_reservation2 .green_square {
+  width: 100%;
+  height: 17%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #4ADE80;
+}
+.hiden_section .reservation .center_reservation2 .green_square .center_green {
+  width: 85%;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.hiden_section .reservation .center_reservation2 .green_square .center_green h1 {
+  font-family: "Popins-SB";
+  font-size: 36px;
+  color: white;
+}
+.hiden_section .reservation .center_reservation2 .green_square .center_green .cheto_green {
+  width: 100%;
+  height: 20%;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 15px;
+}
+.hiden_section .reservation .center_reservation2 .green_square .center_green .cheto_green img {
+  width: auto;
+  height: 60%;
+}
+.hiden_section .reservation .center_reservation2 .green_square .center_green .cheto_green p {
+  font-family: "Popins-R";
+  font-size: 15px;
+  color: white;
+}
+.hiden_section .reservation .center_reservation2 .detail_reserv {
+  width: 100%;
+  height: 66%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hiden_section .reservation .center_reservation2 .detail_reserv .center_detail_re {
+  width: 90%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.hiden_section .reservation .center_reservation2 .detail_reserv .center_detail_re .verh_res {
+  width: 100%;
+  height: 45%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.hiden_section .reservation .center_reservation2 .detail_reserv .center_detail_re .verh_res .imgegka {
+  width: 25%;
+  height: auto;
+}
+.hiden_section .reservation .center_reservation2 .detail_reserv .center_detail_re .verh_res .reserv_detail {
+  width: 40%;
+  height: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.hiden_section .reservation .center_reservation2 .detail_reserv .center_detail_re .verh_res .reserv_detail h3 {
+  font-family: "Popins-SB";
+  font-size: 24px;
+  color: #311F09;
+}
+.hiden_section .reservation .center_reservation2 .detail_reserv .center_detail_re .verh_res .reserv_detail .lent_inf {
+  width: 100%;
+  height: 20%;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 15px;
+}
+.hiden_section .reservation .center_reservation2 .detail_reserv .center_detail_re .verh_res .reserv_detail .lent_inf img {
+  width: auto;
+  height: 24px;
+}
+.hiden_section .reservation .center_reservation2 .detail_reserv .center_detail_re .verh_res .reserv_detail .lent_inf p {
+  font-family: "Popins-R";
+  font-size: 15px;
+  color: #5C4529;
+}
+.hiden_section .reservation .center_reservation2 .detail_reserv .center_detail_re .verh_res .buttons_red_blue {
+  width: 30%;
+  height: 45%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.hiden_section .reservation .center_reservation2 .detail_reserv .center_detail_re .verh_res .buttons_red_blue button {
+  width: 100%;
+  height: 45%;
+  border-style: none;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Popins-SB";
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+.hiden_section .reservation .center_reservation2 .detail_reserv .center_detail_re .verh_res .buttons_red_blue .blue {
+  background-color: #CCE4FF;
+  color: #2563EB;
+}
+.hiden_section .reservation .center_reservation2 .detail_reserv .center_detail_re .verh_res .buttons_red_blue .blue:hover {
+  background-color: #93C5FD;
+}
+.hiden_section .reservation .center_reservation2 .detail_reserv .center_detail_re .verh_res .buttons_red_blue .red {
+  background-color: #FFE4E6;
+  color: #DC2626;
+}
+.hiden_section .reservation .center_reservation2 .detail_reserv .center_detail_re .verh_res .buttons_red_blue .red:hover {
+  background-color: #FECDD3;
+}
+.hiden_section .reservation .center_reservation2 .detail_reserv .center_detail_re .niz_res {
+  width: 100%;
+  height: 50%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.hiden_section .reservation .center_reservation2 .detail_reserv .center_detail_re .niz_res .select_w {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.hiden_section .reservation .center_reservation2 .detail_reserv .center_detail_re .niz_res .select_w .select_center_reservestion {
+  width: 100%;
+  height: 22%;
+  border-style: none;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  background-color: #F5F5F5;
+  font-family: "Popins-R";
+  font-size: 14px;
+  color: #A08D76;
+  padding: 5%;
+  cursor: pointer;
+}
+.hiden_section .reservation .center_reservation2 .detail_reserv .center_detail_re .niz_res .select_w textarea {
+  width: 100%;
+  height: 73%;
+  border-style: none;
+  border-radius: 15px;
+  background-color: #F5F5F5;
+  font-family: "Popins-R";
+  font-size: 14px;
+  color: #A08D76;
+  padding: 5%;
+}
+.hiden_section .reservation .center_reservation2 .detail_reserv .center_detail_re .niz_res .text_info_card {
+  width: 45%;
+  height: 60%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.hiden_section .reservation .center_reservation2 .detail_reserv .center_detail_re .niz_res .text_info_card h3 {
+  font-family: "Popins-SB";
+  font-size: 24px;
+  color: #311F09;
+}
+.hiden_section .reservation .center_reservation2 .detail_reserv .center_detail_re .niz_res .text_info_card p {
+  font-family: "Popins-R";
+  font-size: 14px;
+  color: #5C4529;
+  line-height: 180%;
+}
+.hiden_section .reservation .center_reservation_cancel {
+  width: 80%;
+  height: 80%;
+  display: none;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  position: absolute;
+  background-color: #F9F9F9;
+  z-index: 10;
+}
+.hiden_section .reservation .center_reservation_cancel .header_reser {
+  width: 80%;
+  height: 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.hiden_section .reservation .center_reservation_cancel .header_reser img {
+  width: auto;
+  height: 50px;
+}
+.hiden_section .reservation .center_reservation_cancel .header_reser div {
+  width: 20%;
+  height: 50%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.hiden_section .reservation .center_reservation_cancel .header_reser div button {
+  width: 45%;
+  height: 70%;
+  border-style: none;
+  border-radius: 100px;
+  color: white;
+  font-family: "Popins-SB";
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+.hiden_section .reservation .center_reservation_cancel .header_reser div button:first-child {
+  background-color: #FF8A00;
+}
+.hiden_section .reservation .center_reservation_cancel .header_reser div button:first-child:hover {
+  background-color: #ffaf54;
+}
+.hiden_section .reservation .center_reservation_cancel .header_reser div button:last-child {
+  background-color: #3FA72F;
+}
+.hiden_section .reservation .center_reservation_cancel .header_reser div button:last-child:hover {
+  background-color: #81e671;
+}
+.hiden_section .reservation .center_reservation_cancel .orange_cancel_banner {
+  width: 100%;
+  height: 15%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #FF8A00;
+  background-image: url(resource/Rounds_bg.svg);
+  background-size: 50%;
+  background-position: right center;
+  background-repeat: no-repeat;
+}
+.hiden_section .reservation .center_reservation_cancel .orange_cancel_banner .center_orange {
+  width: 85%;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.hiden_section .reservation .center_reservation_cancel .orange_cancel_banner .center_orange h1 {
+  font-family: "Popins-SB";
+  font-size: 40px;
+  color: white;
+}
+.hiden_section .reservation .center_reservation_cancel .orange_cancel_banner .center_orange .cheto_green {
+  width: 100%;
+  height: 15%;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 15px;
+}
+.hiden_section .reservation .center_reservation_cancel .orange_cancel_banner .center_orange .cheto_green img {
+  width: auto;
+  height: 60%;
+  filter: invert(1);
+}
+.hiden_section .reservation .center_reservation_cancel .orange_cancel_banner .center_orange .cheto_green p {
+  font-family: "Popins-R";
+  font-size: 15px;
+  color: white;
+}
+.hiden_section .reservation .center_reservation_cancel .cancel_content_area {
+  width: 100%;
+  height: 60%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hiden_section .reservation .center_reservation_cancel .cancel_content_area .center_cancel_detail {
+  width: 90%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.hiden_section .reservation .center_reservation_cancel .cancel_content_area .center_cancel_detail .verh_cancel {
+  width: 100%;
+  height: 50%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.hiden_section .reservation .center_reservation_cancel .cancel_content_area .center_cancel_detail .verh_cancel img {
+  width: 220px;
+  height: 220px;
+  border-radius: 100%;
+  object-fit: cover;
+  border: 15px solid #F2ECE6;
+}
+.hiden_section .reservation .center_reservation_cancel .cancel_content_area .center_cancel_detail .verh_cancel .reserv_detail {
+  width: 40%;
+  height: 60%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.hiden_section .reservation .center_reservation_cancel .cancel_content_area .center_cancel_detail .verh_cancel .reserv_detail h3 {
+  font-family: "Popins-SB";
+  font-size: 24px;
+  color: #311F09;
+}
+.hiden_section .reservation .center_reservation_cancel .cancel_content_area .center_cancel_detail .verh_cancel .reserv_detail .lent_inf {
+  width: 100%;
+  height: 25%;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 15px;
+}
+.hiden_section .reservation .center_reservation_cancel .cancel_content_area .center_cancel_detail .verh_cancel .reserv_detail .lent_inf img {
+  width: auto;
+  height: 24px;
+}
+.hiden_section .reservation .center_reservation_cancel .cancel_content_area .center_cancel_detail .verh_cancel .reserv_detail .lent_inf p {
+  font-family: "Popins-R";
+  font-size: 15px;
+  color: #5C4529;
+}
+.hiden_section .reservation .center_reservation_cancel .cancel_content_area .center_cancel_detail .verh_cancel .cancel_btn_area {
+  width: 30%;
+  height: 20%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+.hiden_section .reservation .center_reservation_cancel .cancel_content_area .center_cancel_detail .verh_cancel .cancel_btn_area .red_big_btn {
+  width: 100%;
+  height: 100%;
+  border-style: none;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #FF3838;
+  color: white;
+  font-family: "Popins-SB";
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+.hiden_section .reservation .center_reservation_cancel .cancel_content_area .center_cancel_detail .verh_cancel .cancel_btn_area .red_big_btn:hover {
+  background-color: #ff6b6b;
+}
+
+.dop_80vh {
+  height: 80vh;
+  width: 100%;
+  display: none;
+}
+
+footer {
+  width: 100%;
+  height: 60vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #3D2817;
+}
+
+.center-footer {
+  width: 80%;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.spiralka {
+  width: 100%;
+  height: 70%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.soc-logo-text {
+  width: 25%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.soc-logo-text img {
+  width: 40%;
+  height: auto;
+}
+
+.soc-logo-text p {
+  width: 90%;
+  font-family: "Popins-R";
+  font-size: 16px;
+  color: #D0CCC7;
+}
+
+.footer-logos-soc {
+  width: 60%;
+  height: 10%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-logos-soc img {
+  width: 30%;
+  height: auto;
+  border-radius: 100%;
+  background-color: white;
+  cursor: pointer;
+  transition: 0.3s all ease;
+}
+
+.footer-logos-soc img:hover {
+  transform: scale(1.1);
+}
+
+.page-footer, .info-footer, .touch_footer {
+  width: 20%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.page-footer h3, .info-footer h3, .touch_footer h3 {
+  font-family: "Popins-SB";
+  font-size: 22px;
+  color: #FF8A00;
+}
+
+.page-footer div, .info-footer div, .touch_footer div {
+  width: 100%;
+  height: 70%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.footer_li {
+  list-style: none;
+}
+
+.footer_a {
+  font-family: "Popins-R";
+  font-size: 16px;
+  color: #D0CCC7;
+  text-decoration: none;
+  transition: 0.3s all ease;
+}
+
+.footer_a:hover {
+  color: #FF8A00;
+}
+
+.touch_footer .footer_li {
+  font-family: "Popins-R";
+  font-size: 14px;
+  color: #D0CCC7;
+  margin-bottom: 15px;
+  list-style: none;
+}
+
+.copyright {
+  width: 100%;
+  height: 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.copyright p {
+  font-family: "Popins-R";
+  font-size: 14px;
+  color: #D0CCC7;
+}
+
+/*# sourceMappingURL=style.css.map */

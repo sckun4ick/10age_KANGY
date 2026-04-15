@@ -1,0 +1,863 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "Popins-R";
+  src: url(resource/font/Popins/Poppins-Regular.ttf);
+}
+@font-face {
+  font-family: "Popins-SB";
+  src: url(resource/font/Popins/Poppins-SemiBold.ttf);
+}
+@font-face {
+  font-family: "Raleway-B";
+  src: url(resource/font/Raleway/Raleway-v4020-Bold.otf);
+}
+header {
+  width: 100%;
+  height: 20vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+nav {
+  width: 80%;
+  height: 80%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+ul {
+  width: 50%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  font-family: "Popins-R";
+  font-size: 14px;
+  color: #311F09;
+  transition: 0.5s all ease;
+}
+
+a:hover {
+  color: #FF8A00;
+}
+
+.cheto {
+  width: 20%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cheto div {
+  min-width: 50px;
+  min-height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 100%;
+  background-color: #D0CCC7;
+}
+
+.cheto div img {
+  width: auto;
+  height: 75%;
+}
+
+.a_green_butt {
+  width: 60%;
+  height: 100%;
+}
+
+.greenButt {
+  width: 100%;
+  height: 100%;
+  border-style: none;
+  border-radius: 100px;
+  padding: 5%;
+  background-color: #3FA72F;
+  color: white;
+  font-family: "Popins-R";
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+
+.greenButt:hover {
+  background-color: #81e671;
+}
+
+.menuSection {
+  width: 100%;
+  height: 350vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.menuSection .center_section {
+  width: 80%;
+  height: 97%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.menuSection .center_section h1 {
+  font-family: "Raleway-B";
+  font-size: 80px;
+  color: #311F09;
+}
+.menuSection .center_section .menu_lent {
+  width: 100%;
+  height: 2%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.menuSection .center_section .menu_lent .black_butt_menu {
+  width: 15%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-style: none;
+  border-radius: 100px;
+  padding: 2.5%;
+  background-color: #311F09;
+  color: white;
+  font-family: "Popins-SB";
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+.menuSection .center_section .menu_lent .yellow_butt:hover {
+  background-color: #523818;
+}
+.menuSection .center_section .menu_lent .butt_menu {
+  width: 15%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-style: none;
+  border-radius: 100px;
+  padding: 2.5%;
+  background-color: #d0ccc7;
+  color: #311F09;
+  font-family: "Popins-SB";
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+.menuSection .center_section .menu_lent .butt_menu:hover {
+  background-color: #ffffff;
+}
+
+.dve_chasti_opusa {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.dve_chasti_opusa .left_carcas {
+  width: 55%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.dve_chasti_opusa .left_carcas .verh_left {
+  width: 100%;
+  height: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.dve_chasti_opusa .left_carcas .verh_left .title_check {
+  width: 20%;
+  height: 5%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  border-bottom: 2px solid #FF8A00;
+}
+.dve_chasti_opusa .left_carcas .verh_left .title_check h2 {
+  font-family: "Popins-SB";
+  font-size: 30px;
+  color: #000000;
+  line-height: auto;
+}
+.dve_chasti_opusa .left_carcas .verh_left .lents {
+  width: 100%;
+  height: 90%;
+  display: grid;
+  grid-template-columns: repeat(3, 40%);
+  grid-template-rows: repeat(3, 30%);
+  column-gap: 5%;
+  row-gap: 2.5%;
+  align-items: center;
+}
+.dve_chasti_opusa .left_carcas .verh_left .lents .pizza_article {
+  background-color: rgba(208, 204, 199, 0.1098039216);
+  padding: 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 50px;
+}
+.dve_chasti_opusa .left_carcas .verh_left .lents .pizza_article .pizza_img {
+  width: 80%;
+  height: auto;
+}
+.dve_chasti_opusa .left_carcas .verh_left .lents .pizza_article .stars_img {
+  width: 50%;
+  height: auto;
+}
+.dve_chasti_opusa .left_carcas .verh_left .lents .pizza_article h2 {
+  font-family: "Raleway-B";
+  font-size: 20px;
+  color: #311F09;
+  text-align: center;
+}
+.dve_chasti_opusa .left_carcas .verh_left .lents .pizza_article .just_text {
+  font-size: 10px;
+  font-family: "Popins-R";
+  line-height: 200%;
+  color: #59442B;
+  text-align: center;
+}
+.dve_chasti_opusa .left_carcas .verh_left .lents .pizza_article div {
+  width: 100%;
+  height: 10%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.dve_chasti_opusa .left_carcas .verh_left .lents .pizza_article .price_text {
+  font-family: "Popins-SB";
+  font-size: 18px;
+  color: #311F09;
+}
+.dve_chasti_opusa .left_carcas .verh_left .lents .pizza_article .yellow_butt {
+  width: 45%;
+  height: 100%;
+  border-style: none;
+  border-radius: 100px;
+  padding: 5%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #FF8A00;
+  color: white;
+  font-family: "Popins-R";
+  font-size: 10px;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+.dve_chasti_opusa .left_carcas .verh_left .lents .pizza_article .yellow_butt:hover {
+  background-color: #ffaf54;
+}
+.dve_chasti_opusa .left_carcas .verh_left .niz_crutit {
+  width: 100%;
+  height: 100px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+.dve_chasti_opusa .left_carcas .verh_left .niz_crutit .black_square_butt {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-style: none;
+  border-radius: 15px;
+  background-color: #311F09;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+.dve_chasti_opusa .left_carcas .verh_left .niz_crutit .black_square_butt img {
+  width: auto;
+  height: 40%;
+}
+.dve_chasti_opusa .left_carcas .verh_left .niz_crutit .black_square_butt:hover {
+  background-color: #523818;
+}
+.dve_chasti_opusa .left_carcas .verh_left .niz_crutit .orange_square_num_butt {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-style: none;
+  border-radius: 15px;
+  background-color: #FFF5EB;
+  color: #FF8A00;
+  font-family: "Popins-SB";
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+.dve_chasti_opusa .left_carcas .verh_left .niz_crutit .orange_square_num_butt:hover {
+  background-color: #FF8A00;
+  color: white;
+}
+.dve_chasti_opusa .left_carcas .verh_left .niz_crutit .tree_points_butt {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-style: none;
+  border-radius: 15px;
+  background-color: transparent;
+  color: #A08D76;
+  font-family: "Popins-R";
+  font-size: 20px;
+  cursor: default;
+}
+.dve_chasti_opusa .niz_left {
+  width: 100%;
+  height: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.dve_chasti_opusa .niz_left .title_check {
+  width: 20%;
+  height: 5%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  border-bottom: 2px solid #FF8A00;
+}
+.dve_chasti_opusa .niz_left .title_check h2 {
+  font-family: "Popins-SB";
+  font-size: 30px;
+  color: #000000;
+  line-height: auto;
+}
+.dve_chasti_opusa .niz_left .lents {
+  width: 100%;
+  height: 90%;
+  display: grid;
+  grid-template-columns: repeat(3, 40%);
+  grid-template-rows: repeat(3, 30%);
+  column-gap: 5%;
+  row-gap: 2.5%;
+  align-items: center;
+}
+.dve_chasti_opusa .niz_left .lents .pizza_article {
+  background-color: rgba(208, 204, 199, 0.1098039216);
+  padding: 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 50px;
+}
+.dve_chasti_opusa .niz_left .lents .pizza_article .pizza_img {
+  width: 80%;
+  height: auto;
+}
+.dve_chasti_opusa .niz_left .lents .pizza_article .stars_img {
+  width: 50%;
+  height: auto;
+}
+.dve_chasti_opusa .niz_left .lents .pizza_article h2 {
+  font-family: "Raleway-B";
+  font-size: 20px;
+  color: #311F09;
+  text-align: center;
+}
+.dve_chasti_opusa .niz_left .lents .pizza_article .just_text {
+  font-size: 10px;
+  font-family: "Popins-R";
+  line-height: 200%;
+  color: #59442B;
+  text-align: center;
+}
+.dve_chasti_opusa .niz_left .lents .pizza_article div {
+  width: 100%;
+  height: 10%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.dve_chasti_opusa .niz_left .lents .pizza_article .price_text {
+  font-family: "Popins-SB";
+  font-size: 18px;
+  color: #311F09;
+}
+.dve_chasti_opusa .niz_left .lents .pizza_article .yellow_butt {
+  width: 45%;
+  height: 100%;
+  border-style: none;
+  border-radius: 100px;
+  padding: 5%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #FF8A00;
+  color: white;
+  font-family: "Popins-R";
+  font-size: 10px;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+.dve_chasti_opusa .niz_left .lents .pizza_article .yellow_butt:hover {
+  background-color: #ffaf54;
+}
+.dve_chasti_opusa .niz_left .niz_crutit {
+  width: 100%;
+  height: 100px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+.dve_chasti_opusa .niz_left .niz_crutit .black_square_butt {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-style: none;
+  border-radius: 15px;
+  background-color: #311F09;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+.dve_chasti_opusa .niz_left .niz_crutit .black_square_butt img {
+  width: auto;
+  height: 40%;
+}
+.dve_chasti_opusa .niz_left .niz_crutit .black_square_butt:hover {
+  background-color: #523818;
+}
+.dve_chasti_opusa .niz_left .niz_crutit .orange_square_num_butt {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-style: none;
+  border-radius: 15px;
+  background-color: #FFF5EB;
+  color: #FF8A00;
+  font-family: "Popins-SB";
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+.dve_chasti_opusa .niz_left .niz_crutit .orange_square_num_butt:hover {
+  background-color: #FF8A00;
+  color: white;
+}
+.dve_chasti_opusa .niz_left .niz_crutit .tree_points_butt {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-style: none;
+  border-radius: 15px;
+  background-color: transparent;
+  color: #A08D76;
+  font-family: "Popins-R";
+  font-size: 20px;
+  cursor: default;
+}
+
+.right_carcas {
+  width: 25%;
+  height: 45%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.right_carcas .center_right_c {
+  width: 90%;
+  height: 90%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+.right_carcas .center_right_c .golub {
+  width: 100%;
+  height: 8%;
+  border-style: none;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #512982;
+  color: white;
+  font-family: "Popins-SB";
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+.right_carcas .center_right_c .golub:hover {
+  background-color: rgb(156, 118, 211);
+}
+.right_carcas .center_right_c .plus_posi_price {
+  width: 100%;
+  height: 40%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+.right_carcas .center_right_c .plus_posi_price .order_posi {
+  width: 100%;
+  height: 28%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px dashed #D0CCC7;
+  padding-bottom: 10px;
+}
+.right_carcas .center_right_c .plus_posi_price .order_posi .posi_tit {
+  width: 100%;
+  height: 30%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.right_carcas .center_right_c .plus_posi_price .order_posi .posi_tit h4 {
+  font-family: "Popins-SB";
+  font-size: 18px;
+  color: #311F09;
+}
+.right_carcas .center_right_c .plus_posi_price .order_posi .posi_tit img {
+  width: auto;
+  height: 60%;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+.right_carcas .center_right_c .plus_posi_price .order_posi .posi_tit img:hover {
+  transform: scale(1.1);
+}
+.right_carcas .center_right_c .plus_posi_price .order_posi .niz_posi {
+  width: 100%;
+  height: 70%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.right_carcas .center_right_c .plus_posi_price .order_posi .niz_posi .plus_minus {
+  width: 35%;
+  height: 40%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #F9F9F9;
+  border-radius: 100px;
+  padding: 0 10px;
+}
+.right_carcas .center_right_c .plus_posi_price .order_posi .niz_posi .plus_minus button {
+  width: 25px;
+  height: 25px;
+  border-style: none;
+  border-radius: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  color: #311F09;
+  font-family: "Popins-SB";
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+.right_carcas .center_right_c .plus_posi_price .order_posi .niz_posi .plus_minus button:hover {
+  background-color: #FF8A00;
+  color: white;
+}
+.right_carcas .center_right_c .plus_posi_price .order_posi .niz_posi .plus_minus p {
+  font-family: "Popins-R";
+  font-size: 14px;
+  color: #311F09;
+}
+.right_carcas .center_right_c .plus_posi_price .order_posi .niz_posi h5 {
+  font-family: "Popins-SB";
+  font-size: 18px;
+  color: #FF8A00;
+}
+.right_carcas .center_right_c .vaoucher {
+  width: 100%;
+  height: 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.right_carcas .center_right_c .vaoucher h4 {
+  font-family: "Popins-SB";
+  font-size: 18px;
+  color: #311F09;
+}
+.right_carcas .center_right_c .vaoucher div {
+  width: 100%;
+  height: 40%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.right_carcas .center_right_c .vaoucher div input {
+  width: 80%;
+  height: 100%;
+  border-style: none;
+  border-radius: 15px;
+  padding: 5%;
+  background-color: #F9F9F9;
+  font-family: "Popins-R";
+  font-size: 14px;
+  color: #5C4529;
+  transition: 0.5s all ease;
+}
+.right_carcas .center_right_c .vaoucher div input:focus {
+  outline: none;
+  background-color: #E8E8E8;
+}
+.right_carcas .center_right_c .vaoucher div button {
+  width: 18%;
+  height: 100%;
+  border-style: none;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #53A5E0;
+  color: white;
+  font-family: "Popins-SB";
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+.right_carcas .center_right_c .vaoucher div button:hover {
+  background-color: #73b7e8;
+}
+.right_carcas .center_right_c .itog {
+  width: 100%;
+  height: 22%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.right_carcas .center_right_c .itog div {
+  width: 100%;
+  height: 22%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.right_carcas .center_right_c .itog div h5 {
+  font-family: "Popins-SB";
+  font-size: 16px;
+  color: #311F09;
+}
+.right_carcas .center_right_c .itog div p {
+  font-family: "Popins-SB";
+  font-size: 16px;
+  color: #FF8A00;
+}
+.right_carcas .center_right_c a {
+  width: 100%;
+  height: 5%;
+}
+.right_carcas .center_right_c a .greeeeenBUT {
+  width: 100%;
+  height: 100%;
+  border-style: none;
+  border-radius: 15px;
+  padding: 5%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #3FC66E;
+  color: white;
+  font-family: "Popins-SB";
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+.right_carcas .center_right_c a .greeeeenBUT:hover {
+  background-color: #81e671;
+}
+
+footer {
+  width: 100%;
+  height: 60vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #3D2817;
+}
+
+.center-footer {
+  width: 80%;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.spiralka {
+  width: 100%;
+  height: 70%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.soc-logo-text {
+  width: 25%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.soc-logo-text img {
+  width: 40%;
+  height: auto;
+}
+
+.soc-logo-text p {
+  width: 90%;
+  font-family: "Popins-R";
+  font-size: 16px;
+  color: #D0CCC7;
+  line-height: 1.8;
+}
+
+.footer-logos-soc {
+  width: 60%;
+  height: 10%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-logos-soc img {
+  width: 30%;
+  height: auto;
+  border-radius: 100%;
+  background-color: white;
+  padding: 10px;
+  object-fit: contain;
+  cursor: pointer;
+  transition: 0.3s all ease;
+}
+
+.footer-logos-soc img:hover {
+  transform: scale(1.1);
+}
+
+.page-footer, .info-footer, .touch_footer {
+  width: 20%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.page-footer h3, .info-footer h3, .touch_footer h3 {
+  font-family: "Popins-SB";
+  font-size: 22px;
+  color: #FF8A00;
+}
+
+.page-footer div, .info-footer div, .touch_footer div {
+  width: 100%;
+  height: 70%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.footer_li {
+  list-style: none;
+}
+
+.footer_a {
+  font-family: "Popins-R";
+  font-size: 16px;
+  color: #D0CCC7;
+  text-decoration: none;
+  transition: 0.3s all ease;
+}
+
+.footer_a:hover {
+  color: #FF8A00;
+}
+
+.touch_footer .footer_li {
+  font-family: "Popins-R";
+  font-size: 14px;
+  color: #D0CCC7;
+  margin-bottom: 15px;
+  list-style: none;
+}
+
+.copyright {
+  width: 100%;
+  height: 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.copyright p {
+  font-family: "Popins-R";
+  font-size: 14px;
+  color: #D0CCC7;
+}
+
+/*# sourceMappingURL=style.css.map */

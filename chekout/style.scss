@@ -1,0 +1,694 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+
+}
+
+@font-face {
+    font-family: 'Popins-R';
+    src: url(resource/font/Popins/Poppins-Regular.ttf);
+}
+
+@font-face {
+    font-family: 'Popins-SB';
+    src: url(resource/font/Popins/Poppins-SemiBold.ttf);
+}
+
+@font-face {
+    font-family: 'Raleway-B';
+    src: url(resource/font/Raleway/Raleway-v4020-Bold.otf);
+}
+
+header{
+    width: 100%;
+    height: 20vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav{
+    width: 80%;
+    height: 80%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul{
+    width: 50%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+li{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+
+    font-family: 'Popins-R';
+    font-size: 14px;
+    color: #311F09;
+
+    transition: 0.5s all ease;
+}
+
+a:hover{
+    color: #FF8A00;
+}
+
+
+.cheto{
+    width: 20%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cheto div{
+    min-width: 50px;
+    min-height: 50px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100%;
+
+    background-color: #D0CCC7;
+}
+
+.cheto div img{
+    width: auto;
+    height: 75%;
+}
+
+.greenButt{
+    width: 60%;
+    height: 100%;
+
+    border-style: none;
+    border-radius: 100px;
+    padding: 5%;
+
+    background-color: #3FA72F;
+    color: white;
+    font-family: 'Popins-R';
+    font-size: 14px;
+
+    cursor: pointer;
+    transition: 0.5s all ease;
+}
+
+.greenButt:hover{
+    background-color: #81e671;
+}
+
+section{
+    width: 100%;
+    height: 300vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .center_div{
+        width: 80%;
+        height: 95%;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+
+        .title{
+            width: 100%;
+            height: 5%;
+
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+
+            a{
+                button{
+                    width: 45px;
+                    height: 45px;
+
+                    border-style: none;
+                    border-radius: 100%;
+
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+
+                    background-color: #311F09;
+                    cursor: pointer;
+
+                    img{
+                        width: auto;
+                        height: 40%;
+                    }
+                }
+            }
+
+            h1{
+                font-family: 'Raleway-B';
+                font-size: 48px;
+                color: #311F09;
+            }
+        }
+
+        .verh_spiska{
+            width: 100%;
+            height: 90%;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: flex-start;
+
+            gap: 1%;
+            h3{
+                font-family: 'Popins-SB';
+                font-size: 20px;
+                color: #311F09;
+            }
+
+            .grid_inputs{
+                width: 100%;
+                height: 35%;
+
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 5%;
+
+                input{
+                    width: 100%;
+                    height: 80%;
+
+                    border-style: none;
+                    border-radius: 15px;
+
+                    background-color: #F9F9F9;
+                    font-family: 'Popins-R';
+                    font-size: 14px;
+                    color: #5C4529;
+
+                    padding: 5%;
+                }
+            }
+
+            .note{
+                width: 100%;
+                height: 20%;
+
+                border-style: none;
+                border-radius: 15px;
+
+                background-color: #F9F9F9;
+                font-family: 'Popins-R';
+                font-size: 14px;
+                color: #5C4529;
+
+                padding: 2.5%;
+            }
+
+
+            .nichego_sebe{
+                width: 100%;
+                height: 20%;
+
+                display: flex;
+                flex-direction: column;
+                justify-content: flex-start;
+                align-items: flex-start;
+
+                gap: 15px;
+
+                .vnutri{
+                    width: 35%;
+                    height: 35%;
+
+                    display: flex;
+                    flex-direction: row;
+                    justify-content: space-between;
+                    align-items: center;
+
+                    div{
+                        width: auto;
+                        height: auto;
+
+                        display: flex;
+                        flex-direction: row;
+                        justify-content: flex-start;
+                        align-items: center;
+
+                        gap: 10px;
+
+                        input[type="radio"]{
+                            appearance: none;
+                            width: 20px;
+                            height: 20px;
+
+                            border: 2px solid #5C4529;
+                            border-radius: 100%;
+                            cursor: pointer;
+                        }
+
+                        input[type="radio"]:checked{
+                            border-color: #3FA72F;
+                            background-color: #3FA72F;
+                            box-shadow: inset 0 0 0 4px #F9F9F9;
+                        }
+
+                        p{
+                            font-family: 'Popins-R';
+                            font-size: 14px;
+                            color: #5C4529;
+                        }
+
+                        img{
+                            width: auto;
+                            height: 8px;
+                        }
+                    }
+                }
+            }
+
+            .pay_met{
+                width: 100%;
+                height: 35%;
+
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                align-items: flex-start;
+
+                div{
+                    width: 40%;
+                    height: 20%;
+
+                    display: flex;
+                    flex-direction: row;
+                    justify-content: flex-start;
+                    align-items: center;
+
+                    gap: 15px;
+
+                    background-color: #F9F9F9;
+                    border-radius: 15px;
+
+                    padding-left: 5%;
+
+                    cursor: pointer;
+
+                    input[type="radio"]{
+                        appearance: none;
+                        width: 20px;
+                        height: 20px;
+
+                        border: 2px solid #5C4529;
+                        border-radius: 100%;
+
+                        cursor: pointer;
+                    }
+
+                    input[type="radio"]:checked{
+                        border-color: #3FA72F;
+                        background-color: #3FA72F;
+                        box-shadow: inset 0 0 0 4px #F9F9F9;
+                    }
+
+                    p{
+                        font-family: 'Popins-R';
+                        font-size: 14px;
+                        color: #5C4529;
+                    }
+                }
+            }
+
+            .adress{
+                width: 100%;
+                height: 30%;
+
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                align-items: flex-start;
+
+                .frist_d{
+                    width: 100%;
+                    height: 45%;
+
+                    display: flex;
+                    flex-direction: row;
+                    justify-content: space-between;
+                    align-items: center;
+
+                    input{
+                        width: 75%;
+                        height: 80%;
+
+                        border-style: none;
+                        border-radius: 15px;
+
+                        background-color: #F9F9F9;
+                        font-family: 'Popins-R';
+                        font-size: 14px;
+                        color: #5C4529;
+
+                        padding: 2.5%;
+
+                    }
+
+
+                    button{
+                        width: 22%;
+                        height: 80%;
+
+                        border-style: none;
+                        border-radius: 15px;
+
+                        background-color: #53A5E0;
+                        color: white;
+                        font-family: 'Popins-SB';
+                        font-size: 14px;
+
+                        cursor: pointer;
+                        transition: 0.5s all ease;
+                    }
+
+                    button:hover{
+                        background-color: #4a8ac4;
+                    }
+                }
+
+                .second_d{
+                    width: 75%;
+                    height: 30%;
+
+                    display: flex;
+                    flex-direction: row;
+                    justify-content: flex-start;
+                    align-items: center;
+
+                    gap: 15px;
+
+                    background-color: #F9F9F9;
+                    border-radius: 15px;
+
+                    padding: 2.5%;
+
+                    cursor: pointer;
+
+                    img{
+                        width: auto;
+                        height: 20px;
+                    }
+
+                    p{
+                        font-family: 'Popins-R';
+                        font-size: 14px;
+                        color: #FF3838;
+                    }
+                }
+            }
+
+
+
+            .map_confirmation_section{
+                width: 100%;
+                height: 50%;
+
+                background-image: url(resource/Map.png);
+                background-repeat: no-repeat;
+                background-size: cover;
+
+                border-radius: 25px;
+
+
+                .confirmation_card{
+                    width: 40%;
+                    height: 50%;
+
+
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+
+                    background-color: rgba(255, 255, 255, 0.781);
+                    border-radius: 25px;
+
+                    .center_confirmation_card{
+                        width: 90%;
+                        height: 90%;
+
+
+                        display: flex;
+                        flex-direction: row;
+                        justify-content: center;
+                        align-items: center;
+                    
+
+                        .card_image{
+                            width: 50%;
+                            height: auto;
+
+                            border-radius: 20px;
+
+                            img{
+                                width: 60%;
+                                height: auto;
+                                object-fit: cover;
+                            }
+                        }
+
+                        .card_details{
+                            width: 50%;
+                            height: 100%;
+
+                            display: flex;
+                            flex-direction: column;
+                            justify-content: space-between;
+                            align-items: flex-start;
+
+                            h3{
+                                font-family: 'Popins-SB';
+                                font-size: 25px;
+                                color: #311F09;
+                            }
+
+                            p{
+                                font-family: 'Popins-R';
+                                font-size: 18px;
+                                color: #311F09;
+                                line-height: 153%;
+                            }
+
+                            .confirm_btn{
+                                width: 100%;
+                                height: 20%;
+
+                                border-style: none;
+                                border-radius: 15px;
+
+                                background-color: #FF3838;
+                                color: white;
+                                font-family: 'Popins-SB';
+                                font-size: 20px;
+
+                                cursor: pointer;
+                                transition: 0.5s all ease;
+                            }
+
+                            .confirm_btn:hover{
+                                background-color: #ff6b6b;
+                            }
+                        }
+                    }
+                }
+            }
+
+            
+
+            .for_butt{
+                width: 100%;
+                height: 8%;
+
+                display: flex;
+                justify-content: center;
+                align-items: center;
+
+                margin-top: 2%;
+
+                a{
+                    width: 40%;
+                    height: 100%;
+
+                    .orange{
+                        width: 100%;
+                        height: 100%;
+
+                        border-style: none;
+                        border-radius: 15px;
+
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+
+                        background-color: #FF8A00;
+                        color: white;
+                        font-family: 'Popins-SB';
+                        font-size: 18px;
+
+                        cursor: pointer;
+                        transition: 0.5s all ease;
+                    }
+
+                    .orange:hover{
+                        background-color: #ffaf54;
+                    }
+                }
+                
+            }
+            
+        }
+    }
+}
+
+footer{
+    width: 100%;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #3D2817;
+}
+.center-footer{
+    width: 80%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.spiralka{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+.soc-logo-text{
+    width: 25%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+.soc-logo-text img{
+    width: 40%;
+    height: auto;
+}
+.soc-logo-text p{
+    width: 90%;
+    font-family: 'Popins-R';
+    font-size: 16px;
+    color: #D0CCC7;
+    line-height: 1.8;
+}
+.footer-logos-soc{
+    width: 60%;
+    height: 10%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer-logos-soc img{
+    width: 30%;
+    height: auto;
+
+    border-radius: 100%;
+    background-color: white;
+    padding: 10px;
+    object-fit: contain;
+    cursor: pointer;
+    transition: 0.3s all ease;
+}
+.footer-logos-soc img:hover{
+    transform: scale(1.1);
+}
+.page-footer, .info-footer, .touch_footer{
+    width: 20%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+.page-footer h3, .info-footer h3, .touch_footer h3{
+    font-family: 'Popins-SB';
+    font-size: 22px;
+    color: #FF8A00;
+}
+.page-footer div, .info-footer div, .touch_footer div{
+    width: 100%;
+    height: 70%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+.footer_li{
+    list-style: none;
+
+}
+.footer_a{
+    font-family: 'Popins-R';
+    font-size: 16px;
+    color: #D0CCC7;
+
+    text-decoration: none;
+    transition: 0.3s all ease;
+}
+.footer_a:hover{
+    color: #FF8A00;
+}
+.touch_footer .footer_li{
+    font-family: 'Popins-R';
+    font-size: 14px;
+
+    color: #D0CCC7;
+    margin-bottom: 15px;
+    list-style: none;
+}
+.copyright{
+    width: 100%;
+    height: 10%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.copyright p{
+    font-family: 'Popins-R';
+    font-size: 14px;
+    color: #D0CCC7;
+}

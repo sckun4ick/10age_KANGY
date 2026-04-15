@@ -1,0 +1,1068 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'Popins-R';
+    src: url(resource/font/Popins/Poppins-Regular.ttf);
+}
+
+@font-face {
+    font-family: 'Popins-SB';
+    src: url(resource/font/Popins/Poppins-SemiBold.ttf);
+}
+
+@font-face {
+    font-family: 'Raleway-B';
+    src: url(resource/font/Raleway/Raleway-v4020-Bold.otf);
+}
+
+header{
+    width: 100%;
+    height: 20vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav{
+    width: 80%;
+    height: 80%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul{
+    width: 50%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+li{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+
+    font-family: 'Popins-R';
+    font-size: 14px;
+    color: #311F09;
+
+    transition: 0.5s all ease;
+}
+
+a:hover{
+    color: #FF8A00;
+}
+
+
+.cheto{
+    width: 20%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cheto div{
+    min-width: 50px;
+    min-height: 50px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100%;
+
+    background-color: #D0CCC7;
+}
+
+.cheto div img{
+    width: auto;
+    height: 75%;
+}
+
+.a_green_butt{
+    width: 60%;
+    height: 100%;
+}
+
+.greenButt{
+    width: 100%;
+    height: 100%;
+
+    border-style: none;
+    border-radius: 100px;
+    padding: 5%;
+
+    background-color: #3FA72F;
+    color: white;
+    font-family: 'Popins-R';
+    font-size: 14px;
+
+    cursor: pointer;
+    transition: 0.5s all ease;
+}
+
+.greenButt:hover{
+    background-color: #81e671;
+}
+
+.restoran{
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.centerRestouran{
+    width: 80%;
+    height: 80%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.leftResturan{
+    width: 50%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.orange{
+    width: 30%;
+    height: 5%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 5%;
+    background-color: #ff88001f;
+    border-radius: 100px;
+}
+
+.orange p{
+    font-family: 'Popins-R';
+    font-size: 14px;
+    color: #ff8c00;
+}
+
+.leftResturan h1{
+    width: 50%;
+
+    font-family: 'Raleway-B';
+    font-size: 80px;
+    color: #311F09;
+
+
+}
+
+.uhti{
+    width: 100%;
+
+    font-family: 'Popins-R';
+    font-size: 14px;
+    color: #5C4529;
+
+}
+
+.buttons{
+    width: 80%;
+    height: 12%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.yelbutt{
+    width: 45%;
+    height: 100%;
+}
+
+.yellowButt{
+    width: 100%;
+    height: 100%;
+
+    border-style: none;
+    border-radius: 100px;
+    padding: 5%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #FF8A00;
+    color: white;
+    font-family: 'Popins-R';
+    font-size: 14px;
+
+    cursor: pointer;
+    transition: 0.5s all ease;
+}
+
+.yellowButt:hover{
+    background-color: #ffaf54;
+}
+
+.resbutt{
+    width: 45%;
+    height: 100%;
+}
+
+.greenButt2{
+    width: 100%;
+    height: 100%;
+
+    border-style: none;
+    border-radius: 100px;
+    padding: 5%;
+
+    background-color: #3FA72F;
+    color: white;
+    font-family: 'Popins-R';
+    font-size: 14px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+    transition: 0.5s all ease;
+}
+
+.greenButt2:hover{
+    background-color: #81e671;
+}
+
+.rightResturan{
+    width: 50%;
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.rightResturan img{
+    width: 110%;
+    height: auto;
+
+    position: relative;
+    top: 50px;
+    left: 25px;
+}
+
+.welcomeDeliZio{
+    width: 100%;
+    height: 100vh;
+
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #ECF9F0;
+}
+
+.center-welcome{
+    width: 80%;
+    height: 80%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.center-welcome img{
+    width: 60%;
+    height: auto;
+}
+
+.right-div-welcome{
+    width: 40%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.new_boy_a{
+    width: 50%;
+    height: 10%;
+}
+
+.a_ye_3{
+    width: 50%;
+    height: 10%;
+}
+
+.butt-yellow3{
+    width: 100%;
+    height: 100%;
+
+    border-style: none;
+    border-radius: 100px;
+    padding: 5%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #FF8A00;
+    color: white;
+    font-family: 'Popins-R';
+    font-size: 14px;
+
+    cursor: pointer;
+    transition: 0.5s all ease;
+}
+
+.butt-yellow3:hover{
+    background-color: #ffaf54;
+}
+
+.title-welcome{
+    font-family: 'Raleway-B';
+    font-size: 72px;
+    color: #311F09;
+}
+
+.title-welcome span{
+    font-family: 'Raleway-B';
+    font-size: 72px;
+    color: #FF8A00;
+}
+
+.menuSection {
+  width: 100%;
+  height: 195vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.menuSection .center_section {
+  width: 80%;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.menuSection h1 {
+  font-family: "Raleway-B";
+  font-size: 80px;
+  color: #311F09;
+}
+.menuSection .menu_lent {
+  width: 100%;
+  height: 5%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.menuSection .black_butt_menu {
+  width: 17%;
+  height: 100%;
+  border-style: none;
+  border-radius: 100px;
+  padding: 2.5%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #311F09;
+  color: white;
+  font-family: "Popins-SB";
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+.menuSection .yellow_butt:hover {
+  background-color: #523818;
+}
+.menuSection .butt_menu {
+  width: 17%;
+  height: 100%;
+  border-style: none;
+  border-radius: 100px;
+  padding: 2.5%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #d0ccc7;
+  color: #311F09;
+  font-family: "Popins-SB";
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+.menuSection .yellow_butt:hover {
+  background-color: #ffffff;
+}
+
+.lents {
+  width: 100%;
+  height: 80%;
+  display: grid;
+  grid-template-columns: repeat(3, 30%);
+  grid-template-rows: repeat(2, 50%);
+  -moz-column-gap: 5%;
+       column-gap: 5%;
+  align-items: center;
+}
+.lents .pizza_article {
+  background-color: rgba(208, 204, 199, 0.1098039216);
+  padding: 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 50px;
+}
+.lents .pizza_article .pizza_img {
+  width: 60%;
+  height: auto;
+}
+.lents .pizza_article h2 {
+  font-family: "Raleway-B";
+  font-size: 30px;
+  color: #311F09;
+  text-align: center;
+}
+.lents .pizza_article .just_text {
+  font-size: 14px;
+  font-family: "Popins-R";
+  line-height: 200%;
+  color: #59442B;
+  text-align: center;
+}
+.lents .pizza_article div {
+  width: 100%;
+  height: 10%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.lents .pizza_article .price_text {
+  font-family: "Popins-SB";
+  font-size: 25px;
+  color: #311F09;
+}
+.lents .pizza_article .yellow_butt {
+  width: 45%;
+  height: 100%;
+  border-style: none;
+  border-radius: 100px;
+  padding: 5%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #FF8A00;
+  color: white;
+  font-family: "Popins-R";
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+.lents .pizza_article .yellow_butt:hover {
+  background-color: #ffaf54;
+}
+
+.niz_crutit {
+  width: 100%;
+  height: 100px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+.niz_crutit .black_square_butt {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-style: none;
+  border-radius: 15px;
+  background-color: #311F09;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+.niz_crutit .black_square_butt img {
+  width: auto;
+  height: 40%;
+}
+.niz_crutit .black_square_butt:hover {
+  background-color: #523818;
+}
+.niz_crutit .orange_square_num_butt {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-style: none;
+  border-radius: 15px;
+  background-color: #FFF5EB;
+  color: #FF8A00;
+  font-family: "Popins-SB";
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+.niz_crutit .orange_square_num_butt:hover {
+  background-color: #FF8A00;
+  color: white;
+}
+.niz_crutit .tree_points_butt {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-style: none;
+  border-radius: 15px;
+  background-color: transparent;
+  color: #A08D76;
+  font-family: "Popins-R";
+  font-size: 20px;
+  cursor: default;
+}
+
+.table-Comedy{
+    width: 100%;
+    height: 100vh;
+
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #ECF9F0;
+}
+
+.center-comedy{
+    width: 80%;
+    height: 80%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.center-comedy img{
+    width: 50%;
+    height: auto;
+}
+
+.greatest-chef{
+    width: 100%;
+    height: 200vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.center-greatest-chef{
+    width: 80%;
+    height: 80%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.center-greatest-chef h1{
+    font-family: 'Raleway-B';
+    font-size: 72px;
+    color: #311F09;
+}
+
+.imgs-chefs{
+    width: 100%;
+    height: 55%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.imgs-chefs article{
+    width: 35%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.imgs-chefs article img{
+    width: 70%;
+    height: auto;
+    /* object-fit: cover; */
+}
+
+.imgs-chefs article h6{
+    color: #311F09;
+    font-family: 'Popins-SB';
+    font-size: 25px;
+}
+
+.imgs-chefs article p{
+    color: #A08D76;
+    font-family: 'Popins-R';
+    font-size: 25px;
+}
+
+.butt-yellow5{
+    width: 35%;
+    height: 7%;
+
+    border-style: none;
+    border-radius: 100px;
+    padding: 3%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #FF8A00;
+    color: white;
+    font-family: 'Popins-R';
+    font-size: 14px;
+
+    cursor: pointer;
+    transition: 0.5s all ease;
+}
+
+.butt-yellow5:hover{
+    background-color: #ffaf54;
+}
+
+.customers-say{
+    width: 100%;
+    height: 200vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #F9F9F9;
+    background-image: url(resource/Rounds_bg.svg);
+    
+    background-size: 90%;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+.center-customers-say{
+    width: 80%;
+    height: 80%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.center-customers-say h1{
+    font-family: 'Raleway-B';
+    font-size: 72px;
+    color: #311F09;
+}
+
+.img-woman-say{
+    width: 30%;
+    height: 30%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+
+    padding: 2%;
+}
+
+.img-woman-say img{
+    width: 50%;
+    height: auto;
+}
+
+.img-woman-say h6{
+    color: #311F09;
+    font-family: 'Popins-SB';
+    font-size: 30px;
+}
+
+.img-woman-say p{
+    color: #A08D76;
+    font-family: 'Popins-R';
+    font-size: 25px;
+}
+
+.comment-customers{
+    width: 60%;
+    height: 20%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.comment-customers div:first-child{
+    width: 100%;
+    height: 10%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.comment-customers div:last-child{
+    width: 100%;
+    height: 10%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+.comment-customers div img{
+    width: auto;
+    height: 100%;
+}
+
+.comment-customers p{
+    width: 80%;
+    height: auto;
+
+    color: #A08D76;
+    font-family: 'Popins-R';
+    font-size: 20px;
+    text-align: center;
+}
+
+.img-end-customer{
+    width: 100%;
+    height: auto;
+
+    position: relative;
+    bottom: 50px;
+}
+
+.open-are-from{
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.center-open-are-from{
+    width: 80%;
+    height: 80%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.center-div-cartochka{
+    width: 100%;
+    height: 90%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-image: url(resource/Background.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 50px;
+}
+
+.center-centera-div-cartochka{
+    width: 50%;
+    height: 85%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.center-centera-div-cartochka h1{
+    width: 120%;
+
+    font-family: 'Raleway-B';
+    font-size: 72px;
+    color: white;
+    text-align: center;
+}
+
+.center-centera-div-cartochka h2{
+    font-family: 'Popins-SB';
+    font-size: 40px;
+    color: white;
+}
+
+.timing-text{
+    width: 100%;
+    height: 20%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.timing-text p{
+    color: white;
+    font-family: 'Popins-R';
+    font-size: 20px;
+    text-align: center;
+}
+
+.timing-text div{
+    width: 65%;
+
+    display: flex;
+    justify-content: flex-end;
+}
+
+.buttons-cartochki{
+    width: 100%;
+    height: 15%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.a_yel_6{
+    width: 45%;
+    height: 100%; 
+}
+
+.butt-yellow6{
+    width: 100%;
+    height: 100%;
+
+    border-style: none;
+    border-radius: 100px;
+    padding: 3%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #FF8A00;
+    color: white;
+    font-family: 'Popins-R';
+    font-size: 14px;
+
+    cursor: pointer;
+    transition: 0.5s all ease;
+}
+
+.butt-yellow6:hover{
+    background-color: #ffaf54;
+}
+
+.a_white_1{
+    width: 45%;
+    height: 100%;
+}
+
+.butt-white1{
+    width: 100%;
+    height: 100%;
+
+    border-style: none;
+    border-radius: 100px;
+    padding: 3%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: white;
+    color: #311F09;
+    font-family: 'Popins-R';
+    font-size: 14px;
+
+    cursor: pointer;
+    transition: 0.5s all ease;
+}
+
+.butt-white1:hover{
+    background-color: #c9c9c9;
+}
+
+footer{
+    width: 100%;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #3D2817;
+}
+.center-footer{
+    width: 80%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.spiralka{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+.soc-logo-text{
+    width: 25%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+.soc-logo-text img{
+    width: 40%;
+    height: auto;
+}
+.soc-logo-text p{
+    width: 90%;
+    font-family: 'Popins-R';
+    font-size: 16px;
+    color: #D0CCC7;
+    line-height: 1.8;
+}
+.footer-logos-soc{
+    width: 60%;
+    height: 10%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer-logos-soc img{
+    width: 30%;
+    height: auto;
+
+    border-radius: 100%;
+    background-color: white;
+    padding: 10px;
+    object-fit: contain;
+    cursor: pointer;
+    transition: 0.3s all ease;
+}
+.footer-logos-soc img:hover{
+    transform: scale(1.1);
+}
+.page-footer, .info-footer, .touch_footer{
+    width: 20%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+.page-footer h3, .info-footer h3, .touch_footer h3{
+    font-family: 'Popins-SB';
+    font-size: 22px;
+    color: #FF8A00;
+}
+.page-footer div, .info-footer div, .touch_footer div{
+    width: 100%;
+    height: 70%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+.footer_li{
+    list-style: none;
+
+}
+.footer_a{
+    font-family: 'Popins-R';
+    font-size: 16px;
+    color: #D0CCC7;
+
+    text-decoration: none;
+    transition: 0.3s all ease;
+}
+.footer_a:hover{
+    color: #FF8A00;
+}
+.touch_footer .footer_li{
+    font-family: 'Popins-R';
+    font-size: 14px;
+
+    color: #D0CCC7;
+    margin-bottom: 15px;
+    list-style: none;
+}
+.copyright{
+    width: 100%;
+    height: 10%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.copyright p{
+    font-family: 'Popins-R';
+    font-size: 14px;
+    color: #D0CCC7;
+}

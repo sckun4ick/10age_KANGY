@@ -1,0 +1,426 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "Popins-R";
+  src: url(resource/font/Popins/Poppins-Regular.ttf);
+}
+@font-face {
+  font-family: "Popins-SB";
+  src: url(resource/font/Popins/Poppins-SemiBold.ttf);
+}
+@font-face {
+  font-family: "Raleway-B";
+  src: url(resource/font/Raleway/Raleway-v4020-Bold.otf);
+}
+header {
+  width: 100%;
+  height: 20vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+nav {
+  width: 80%;
+  height: 80%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+ul {
+  width: 50%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  font-family: "Popins-R";
+  font-size: 14px;
+  color: #311F09;
+  transition: 0.5s all ease;
+}
+
+a:hover {
+  color: #FF8A00;
+}
+
+.cheto {
+  width: 20%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cheto div {
+  min-width: 50px;
+  min-height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 100%;
+  background-color: #D0CCC7;
+}
+
+.cheto div img {
+  width: auto;
+  height: 75%;
+}
+.a_green_butt{
+    width: 60%;
+    height: 100%;
+}
+
+.greenButt{
+    width: 100%;
+    height: 100%;
+  border-style: none;
+  border-radius: 100px;
+  padding: 5%;
+  background-color: #3FA72F;
+  color: white;
+  font-family: "Popins-R";
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+
+.greenButt:hover {
+  background-color: #81e671;
+}
+
+.contact {
+  width: 100%;
+  height: 135vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+}
+.contact .ceter_contact {
+  width: 80%;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.contact .ceter_contact h1 {
+  height: 15%;
+  font-family: "Raleway-B";
+  font-size: 72px;
+  color: #311F09;
+}
+.contact .ceter_contact p {
+  width: 50%;
+  height: 15%;
+  font-family: "Popins-R";
+  font-size: 16px;
+  color: #5C4529;
+  text-align: center;
+  line-height: 150%;
+}
+.contact .ceter_contact .inputs_contacts {
+  width: 100%;
+  height: 35%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 2.5%;
+}
+.contact .ceter_contact .inputs_contacts input {
+  width: 100%;
+  height: 80%;
+  border-style: none;
+  border-radius: 15px;
+  padding: 5%;
+  background-color: #F9F9F9;
+  font-family: "Popins-R";
+  font-size: 14px;
+  color: #A08D76;
+  transition: 0.5s all ease;
+}
+.contact .ceter_contact textarea {
+  width: 100%;
+  height: 30%;
+  border-style: none;
+  border-radius: 15px;
+  padding: 5%;
+  background-color: #F9F9F9;
+  font-family: "Popins-R";
+  font-size: 14px;
+  color: #A08D76;
+  resize: none;
+  transition: 0.5s all ease;
+  margin-bottom: 2.5%;
+}
+.contact .ceter_contact button {
+  width: 40%;
+  height: 10%;
+  border-style: none;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #FF8A00;
+  color: white;
+  font-family: "Popins-R";
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+.contact .ceter_contact button:hover {
+  background-color: #ffaf54;
+}
+
+.map_section {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+.map_section .map_container {
+  width: 100%;
+  height: 100%;
+}
+.map_section .map_container .map_iframe {
+  width: 100%;
+  height: 100%;
+  border-style: none;
+}
+.map_section .floating_card {
+  width: 50%;
+  height: 18%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.67);
+  border-radius: 20px;
+  transform: translateX(-50%);
+}
+.map_section .floating_card .close_card {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-style: none;
+  border-radius: 100%;
+  position: absolute;
+  top: -15px;
+  right: -15px;
+  background-color: #FF8A00;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+.map_section .floating_card .close_card img {
+  width: auto;
+  height: 50%;
+}
+.map_section .floating_card .close_card:hover {
+  transform: scale(1.1);
+}
+.map_section .floating_card .card_content {
+  width: 90%;
+  height: 80%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.map_section .floating_card .card_content img {
+  width: 25%;
+  height: 100%;
+  border-radius: 15px;
+  object-fit: cover;
+}
+.map_section .floating_card .card_content .card_text {
+  width: 55%;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.map_section .floating_card .card_content .card_text h3 {
+  font-family: "Popins-SB";
+  font-size: 20px;
+  color: #311F09;
+}
+.map_section .floating_card .card_content .card_text p {
+  font-family: "Popins-R";
+  font-size: 14px;
+  color: #5C4529;
+}
+.map_section .floating_card .card_content .nav_butt {
+  width: 122px;
+  height: 122px;
+  border-style: none;
+  border-radius: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #311F09;
+  cursor: pointer;
+  transition: 0.5s all ease;
+}
+.map_section .floating_card .card_content .nav_butt img {
+  width: auto;
+  height: 40%;
+}
+.map_section .floating_card .card_content .nav_card:hover {
+  transform: scale(1.1);
+  background-color: #523818;
+}
+
+footer {
+  width: 100%;
+  height: 60vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #3D2817;
+}
+
+.center-footer {
+  width: 80%;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.spiralka {
+  width: 100%;
+  height: 70%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.soc-logo-text {
+  width: 25%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.soc-logo-text img {
+  width: 40%;
+  height: auto;
+}
+
+.soc-logo-text p {
+  width: 90%;
+  font-family: "Popins-R";
+  font-size: 16px;
+  color: #D0CCC7;
+}
+
+.footer-logos-soc {
+  width: 60%;
+  height: 10%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-logos-soc img {
+  width: 30%;
+  height: auto;
+  border-radius: 100%;
+  background-color: white;
+  cursor: pointer;
+  transition: 0.3s all ease;
+}
+
+.footer-logos-soc img:hover {
+  transform: scale(1.1);
+}
+
+.page-footer, .info-footer, .touch_footer {
+  width: 20%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.page-footer h3, .info-footer h3, .touch_footer h3 {
+  font-family: "Popins-SB";
+  font-size: 22px;
+  color: #FF8A00;
+}
+
+.page-footer div, .info-footer div, .touch_footer div {
+  width: 100%;
+  height: 70%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.footer_li {
+  list-style: none;
+}
+
+.footer_a {
+  font-family: "Popins-R";
+  font-size: 16px;
+  color: #D0CCC7;
+  text-decoration: none;
+  transition: 0.3s all ease;
+}
+
+.footer_a:hover {
+  color: #FF8A00;
+}
+
+.touch_footer .footer_li {
+  font-family: "Popins-R";
+  font-size: 14px;
+  color: #D0CCC7;
+  margin-bottom: 15px;
+  list-style: none;
+}
+
+.copyright {
+  width: 100%;
+  height: 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.copyright p {
+  font-family: "Popins-R";
+  font-size: 14px;
+  color: #D0CCC7;
+}
+
+/*# sourceMappingURL=style.css.map */
